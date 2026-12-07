@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:Dhanushkumar S | | **Reg. No.:26018607 | |
 |---|---|---|---|
 | **Date:** | | **Batch / Section:** | |
 
